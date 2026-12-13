@@ -5,13 +5,13 @@
 class AgentMemoryMcp < Formula
   desc "MCP server with persistent agent memory and RAG semantic search"
   homepage "https://github.com/ipiton/agent-memory-mcp"
-  version "0.19.1"
+  version "0.20.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.19.1/agent-memory-mcp-0.19.1-darwin-amd64.tar.gz"
-      sha256 "c1c63c55b8d44a37a3744034109e0e030efc5cbc15eddeb305837b890a495380"
+      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.20.0/agent-memory-mcp-0.20.0-darwin-amd64.tar.gz"
+      sha256 "147935b843d3e34f8e01fa65d49ac8a6b53f659542f94848d8f27c22ab000d26"
 
       define_method(:install) do
         bin.install "agent-memory-mcp"
@@ -44,8 +44,8 @@ class AgentMemoryMcp < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.19.1/agent-memory-mcp-0.19.1-darwin-arm64.tar.gz"
-      sha256 "41ccf6d3378680de6560ae5b6c6fe3b581b8840af3528d5000fbc89a563f70c7"
+      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.20.0/agent-memory-mcp-0.20.0-darwin-arm64.tar.gz"
+      sha256 "1b7f1953283fd4890e739ab69cb014055287f0fba238209f600afedd74b87bef"
 
       define_method(:install) do
         bin.install "agent-memory-mcp"
@@ -81,8 +81,8 @@ class AgentMemoryMcp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.19.1/agent-memory-mcp-0.19.1-linux-amd64.tar.gz"
-      sha256 "60cbc7a86fd2d3751c5701d0fc2b088cff9862bcb07732ac356691a4386689f1"
+      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.20.0/agent-memory-mcp-0.20.0-linux-amd64.tar.gz"
+      sha256 "5a9ac8ea4c255b5cb2f58ceb88db9cb2b97f8178cb9b476a8f8644e55130cb04"
       define_method(:install) do
         bin.install "agent-memory-mcp"
         # T101: the service is launched through a wrapper so secrets can come
@@ -114,8 +114,8 @@ class AgentMemoryMcp < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.19.1/agent-memory-mcp-0.19.1-linux-arm64.tar.gz"
-      sha256 "ec03ebcac515a02cd31ec2494a92868d637e1cb89d0f9c710692344d49451e45"
+      url "https://github.com/ipiton/agent-memory-mcp/releases/download/v0.20.0/agent-memory-mcp-0.20.0-linux-arm64.tar.gz"
+      sha256 "40f297ef975dbcb286d30fc4174676d7f35721ed9a5a379da1cda76d04049510"
       define_method(:install) do
         bin.install "agent-memory-mcp"
         # T101: the service is launched through a wrapper so secrets can come
